@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+data/*.pdf
+vector_stores/*
+!vector_stores/.gitkeep
+.DS_Store
+venv/
+.venv/
